@@ -3,6 +3,9 @@
 Request types: GET
 
 ## GET Request
+```
+{}
+```
 
 ## GET Response
 ```
