@@ -4,7 +4,7 @@ Request types: GET
 
 ## GET Request
 ```
-{}
+Empty Body
 ```
 
 ## GET Response
