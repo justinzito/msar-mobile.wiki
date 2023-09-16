@@ -1,4 +1,4 @@
-# Callout Endpoint
+# Endpoint
 /api/callout/{id}
 Request types: GET
 
