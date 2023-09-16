@@ -1,7 +1,7 @@
 # Endpoint
 /api/callout/{id}
 
-Request types: GET, PUT, POST, DELETE
+**Request types:** GET, PUT, POST, DELETE
 
 ## GET Request
 ```
