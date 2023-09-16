@@ -5,7 +5,7 @@ Request types: GET
 ## GET Request
 
 ## GET Response
-`
+```
 {
    "active_callouts": [
       {
@@ -31,4 +31,4 @@ Request types: GET
       },...
    ]
 }
-`
+```
