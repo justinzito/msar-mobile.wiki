@@ -5,7 +5,7 @@
 
 ## GET Request
 ```
-{}
+Empty Body
 ```
 
 ## GET Response
