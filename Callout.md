@@ -34,7 +34,9 @@ Empty Body
             "state": "ca",
             "zip": "00000"
          } //nullable
-      }
+      },
+      "status": "active", //active, archived, 10-22
+      "10-22_message": "copter to UCLA" //nullable
    },
    "personnel": [
       {
@@ -75,7 +77,9 @@ Only required to send the fields that will change. The id field is the only requ
          "state": "ca",
          "zip": "00000"
       } //nullable
-   }
+   },
+   "status": "active",
+   "10-22_message": "copter to UCLA" //nullable
 }
 ```
 ## PUT Response
