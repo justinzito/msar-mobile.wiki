@@ -1,5 +1,6 @@
 # Home Endpoint
 /api/home
+
 Request types: GET
 
 ## GET Request
