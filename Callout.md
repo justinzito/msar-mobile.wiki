@@ -13,7 +13,7 @@ Empty Body
 {
    "details": {
       "id": 1234,
-      "timestamp": ""
+      "timestamp": "yyyy'-'MM'-'dd'T'HH:mm:ss'.'SSSSSS'Z'"
       "type": "rescue",
       "my_response": "10-8", //nullable
       "subject": "MW/20",
@@ -45,7 +45,7 @@ Empty Body
       },...
    ],
    "log_info": {
-      "last_log_timestamp": "Unix Timestamp",
+      "last_log_timestamp": "yyyy'-'MM'-'dd'T'HH:mm:ss'.'SSSSSS'Z'",
       "log_count": 8
    }
 }
@@ -78,3 +78,24 @@ Only required to send the fields that will change. The id field is the only requ
    }
 }
 ```
+## PUT Response
+```
+{
+   "id": 1234,
+   "status": "success"
+}
+```
+
+## DELETE Request
+```
+{
+   "id": 1234
+}
+```
+
+## DELETE Response
+```
+{
+   "id": 1234,
+   "status": "success"
+}
