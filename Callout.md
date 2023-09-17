@@ -13,6 +13,7 @@ Empty Body
 {
    "details": {
       "id": 1234,
+      "timestamp": ""
       "type": "rescue",
       "my_response": "10-8", //nullable
       "subject": "MW/20",
@@ -21,7 +22,19 @@ Empty Body
       "informant_contact": "310-555-9999", //nullable
       "circs": "description of callout",
       "radio_frequency": "Malibu Metro",
-      "location": <location>
+      "location": {
+         "label": "description of location" //nullable,
+         "coordinates": {
+            "lat": "<LATITUDE>",
+            "long": "<LONGITUDE>"
+         }, //nullable
+         "address": {
+            "address": "1234 Main St",
+            "city": "malibu",
+            "state": "ca",
+            "zip": "00000"
+         } //nullable
+      }
    },
    "personnel": [
       {
@@ -50,6 +63,18 @@ Only required to send the fields that will change. The id field is the only requ
    "informant_contact": "310-555-9999",
    "circs": "description of callout",
    "radio_frequency": "Malibu Metro",
-   "location": <location>
+   "location": {
+      "label": "description of location" //nullable,
+      "coordinates": {
+         "lat": "<LATITUDE>",
+         "long": "<LONGITUDE"
+      }, //nullable
+      "address": {
+         "address": "1234 Main St",
+         "city": "malibu",
+         "state": "ca",
+         "zip": "00000"
+      } //nullable
+   }
 }
 ```
