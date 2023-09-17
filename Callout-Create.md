@@ -17,7 +17,7 @@
       "label": "description of location"
       "coordinates": {
          "lat": "<LATITUDE>",
-         "long": "<LONGITUDE"
+         "long": "<LONGITUDE>"
       }, //nullable
       "address": {
          "address": "1234 Main St",
