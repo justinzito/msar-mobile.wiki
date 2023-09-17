@@ -23,7 +23,7 @@ Empty Body
             "label": "description of location" //nullable,
             "coordinates": {
                "lat": "<LATITUDE>",
-               "long": "<LONGITUDE"
+               "long": "<LONGITUDE>"
             }, //nullable
             "address": {
                "address": "1234 Main St",
