@@ -58,4 +58,9 @@ Empty Body
 {
    "id": 3456,
    "status": "success"
-} 
+}
+
+## Post Image Request
+```
+**TODO: Multipart POST request**
+```
