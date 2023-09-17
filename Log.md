@@ -61,6 +61,4 @@ Empty Body
 }
 
 ## Post Image Request
-```
 **TODO: Multipart POST request**
-```
