@@ -1,7 +1,7 @@
 # Endpoint
 /api/callout/{id}
 
-**Request types:** GET, PUT, POST, DELETE
+**Request types:** GET, PUT, DELETE
 
 ## GET Request
 ```
@@ -11,51 +11,45 @@ Empty Body
 ## GET Response
 ```
 {
-   "active_callouts": [
+   "details": {
+      "id": 1234,
+      "type": "rescue",
+      "my_response": "10-8", //nullable
+      "subject": "MW/20",
+      "subject_contact": "310-555-0000", //nullable
+      "informant": "John Smith", //nullable
+      "informant_contact": "310-555-9999", //nullable
+      "circs": "description of callout",
+      "radio_frequency": "Malibu Metro",
+      "location": <location>
+   },
+   "personnel": [
       {
-         "type": "rescue",
-         "timestamp": "yyyy'-'MM'-'dd'T'HH:mm:ss'.'SSSSSS'Z'", //UTC Timestamp
-         "responded": 2, //sum of 10-8 and 10-19
-         "subject": "MW/20",
-         "my_response": "10-8" //nullable,
-         "log_count": 3 //count of log entries for callout
-         "location": {
-            "label": "description of location" //nullable,
-            "coordinates": {
-               "lat": "<LATITUDE>",
-               "long": "<LONGITUDE"
-            }, //nullable
-            "address": {
-               "address": "1234 Main St",
-               "city": "malibu",
-               "state": "ca",
-               "zip": "00000"
-            } //nullable
-         }
+         "id": 2345,
+         "first_name": "Mark",
+         "last_name”: "Jones",
+         "response": "10-8", //nullable
       },...
    ],
-   "archived_callouts: [
-      {
-         "type": "rescue",
-         "timestamp": "yyyy'-'MM'-'dd'T'HH:mm:ss'.'SSSSSS'Z'", //UTC Timestamp
-         "responded": 2, //sum of 10-8 and 10-19
-         "subject": "MW/20",
-         "my_response": "10-8" //nullable,
-         "log_count": 3 //count of log entries for callout
-         "location": {
-            "label": "description of location" //nullable,
-            "coordinates": {
-               "lat": "<LATITUDE>",
-               "long": "<LONGITUDE"
-            }, //nullable
-            "address": {
-               "address": "1234 Main St",
-               "city": "malibu",
-               "state": "ca",
-               "zip": "00000"
-            } //nullable
-         }
-      },...
-   ]
+   "log_info": {
+      "last_log_timestamp": "Unix Timestamp",
+      "log_count": 8
+   }
+}
+```
+
+## PUT Request
+Only required to send the fields that will change. The id field is the only required field for updating a callout.
+```
+{
+   "id": 1234,
+   "type": "rescue",
+   "subject": "MW/20",
+   "subject_contact": "310-555-0000",
+   "informant": "John Smith",
+   "informant_contact": "310-555-9999",
+   "circs": "description of callout",
+   "radio_frequency": "Malibu Metro",
+   "location": <location>
 }
 ```
